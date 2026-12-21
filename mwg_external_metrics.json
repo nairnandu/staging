@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T20:37:53Z",
-  "npm_total": 3410920,
-  "skills_total": 120094,
+  "updated_at": "2026-12-21T13:22:48Z",
+  "npm_total": 3452233,
+  "skills_total": 120534,
   "npm_downloads": [
     {
       "downloads": 0,
@@ -944,8 +944,12 @@
       "day": "2026-12-19"
     },
     {
-      "downloads": 0,
+      "downloads": 41313,
       "day": "2026-12-20"
+    },
+    {
+      "downloads": 0,
+      "day": "2026-12-21"
     }
   ]
 }
